@@ -5,3 +5,6 @@ dist/
 *.minisig
 dperf
 !pkg/dperf
+.code-review-graph/
+graphify-out/
+*.log
