@@ -21,54 +21,20 @@ A high-performance drive benchmarking utility designed to identify storage bottl
 1. **Full Supply-Chain Autonomy**: Eliminates reliance on upstream license changes or unexpected repository deprecations. All core storage, cryptographic, and performance benchmarking dependencies are maintained under `@lgcorzo`.
 2. **Dark Gravity Factory Core Integration**: Essential component powering the autonomous AI factory, high-throughput NVMe/SSD storage nodes, cryptographic security, and automated agent pipelines.
 3. **Compliance & Security**: Sovereign maintenance guarantees compliance with strict enterprise SLAs, EU AI Act, SOC 2 Type II, ISO 25059, and zero-CVE security standards.
-4. **Ecosystem Interoperability**: Direct integration across all 38 repositories in `@lgcorzo` (MinIO Server, MC, KES, Operator, DirectPV, Console, SIMD libraries, etc.).
+4. **Ecosystem Interoperability**: Direct integration across the `@lgcorzo` Sovereign Storage & Dark Gravity ecosystem (MinIO Server, MC, KES, Operator, DirectPV, Console, SIMD libraries, etc.).
 
 ---
 
-## Sovereign MinIO Ecosystem
+<!--DG:ECOSYSTEM-POINTER-->
+## Dark Gravity & Sovereign Storage Ecosystem
 
-Below is the complete 38-repository sovereign infrastructure maintained under `@lgcorzo`:
+This repository is an actively maintained component of the **@lgcorzo Sovereign Storage & Dark Gravity Portfolio** (`63` public repositories: `61` active + `2` archived; `22` non-fork + `41` forks, with `lgcorzo/kes` archived `FROZEN_READONLY`).
 
-| Category | Repository | Description |
-| :--- | :--- | :--- |
-| **Core Storage & Server** | [`lgcorzo/minio`](https://github.com/lgcorzo/minio) | High-Performance Object Storage |
-| | [`lgcorzo/mc`](https://github.com/lgcorzo/mc) | MinIO Client CLI Tool |
-| | [`lgcorzo/kes`](https://github.com/lgcorzo/kes) | Key Encryption Service for Secret Management |
-| | [`lgcorzo/operator`](https://github.com/lgcorzo/operator) | MinIO Kubernetes Operator |
-| | [`lgcorzo/directpv`](https://github.com/lgcorzo/directpv) | Direct-Attached Storage CSI Driver for Kubernetes |
-| | [`lgcorzo/console`](https://github.com/lgcorzo/console) | Web-Based Management Console |
-| **Testing & Tooling** | [`lgcorzo/dperf`](https://github.com/lgcorzo/dperf) | Distributed Drive Performance Benchmarking Utility |
-| | [`lgcorzo/warp`](https://github.com/lgcorzo/warp) | S3 Benchmarking & Performance Measurement Suite |
-| | [`lgcorzo/sidekick`](https://github.com/lgcorzo/sidekick) | High-Performance Sidekick Load Balancer |
-| | [`lgcorzo/subnet-cli`](https://github.com/lgcorzo/subnet-cli) | Subnet Diagnostics and Management Tooling |
-| **SDKs & Client Libraries** | [`lgcorzo/minio-go`](https://github.com/lgcorzo/minio-go) | Go SDK for S3 Compatible Storage |
-| | [`lgcorzo/madmin-go`](https://github.com/lgcorzo/madmin-go) | MinIO Admin API Go Client |
-| | [`lgcorzo/minio-java`](https://github.com/lgcorzo/minio-java) | Java Client SDK |
-| | [`lgcorzo/minio-py`](https://github.com/lgcorzo/minio-py) | Python Client SDK |
-| | [`lgcorzo/minio-js`](https://github.com/lgcorzo/minio-js) | JavaScript / TypeScript SDK |
-| | [`lgcorzo/minio-dotnet`](https://github.com/lgcorzo/minio-dotnet) | .NET Client SDK |
-| | [`lgcorzo/minio-cpp`](https://github.com/lgcorzo/minio-cpp) | C++ Client SDK |
-| | [`lgcorzo/minio-rs`](https://github.com/lgcorzo/minio-rs) | Rust SDK for S3 |
-| | [`lgcorzo/kms-go`](https://github.com/lgcorzo/kms-go) | KMS Interface & Driver Library |
-| | [`lgcorzo/certgen`](https://github.com/lgcorzo/certgen) | X.509 Certificate Generation Utility |
-| **SIMD Acceleration & Math**| [`lgcorzo/sha256-simd`](https://github.com/lgcorzo/sha256-simd) | SIMD-Accelerated SHA-256 in Assembly |
-| | [`lgcorzo/md5-simd`](https://github.com/lgcorzo/md5-simd) | AVX-512 / AVX2 Accelerated MD5 |
-| | [`lgcorzo/blake2b-simd`](https://github.com/lgcorzo/blake2b-simd) | AVX2 Accelerated BLAKE2b |
-| | [`lgcorzo/siphash-simd`](https://github.com/lgcorzo/siphash-simd) | High-Throughput SipHash Implementation |
-| | [`lgcorzo/highwayhash`](https://github.com/lgcorzo/highwayhash) | HighwayHash SIMD Hash Function |
-| | [`lgcorzo/dsha256`](https://github.com/lgcorzo/dsha256) | Direct SHA-256 Hardware Accelerator |
-| **Storage & Security Support**| [`lgcorzo/pkg`](https://github.com/lgcorzo/pkg) | Core Utilities, Console, and Math Packages |
-| | [`lgcorzo/sio-go`](https://github.com/lgcorzo/sio-go) | High-Performance Resilient Stream Encryption |
-| | [`lgcorzo/argon2`](https://github.com/lgcorzo/argon2) | SIMD-Optimized Argon2 Password Hashing |
-| | [`lgcorzo/crypto`](https://github.com/lgcorzo/crypto) | Cryptographic Primitives & Key Management |
-| | [`lgcorzo/mux`](https://github.com/lgcorzo/mux) | High-Throughput HTTP Request Multiplexer |
-| | [`lgcorzo/zip`](https://github.com/lgcorzo/zip) | Streaming ZIP Processing Library |
-| | [`lgcorzo/filepath`](https://github.com/lgcorzo/filepath) | Cross-Platform Filepath Processing Utilities |
-| | [`lgcorzo/colorjson`](https://github.com/lgcorzo/colorjson) | Terminal Colorized JSON Formatter |
-| | [`lgcorzo/elf`](https://github.com/lgcorzo/elf) | ELF Binary Analysis Utilities |
-| | [`lgcorzo/c2goasm`](https://github.com/lgcorzo/c2goasm) | C to Go Assembly Converter Tool |
-| | [`lgcorzo/asm2plan9`](https://github.com/lgcorzo/asm2plan9) | Assembly to Plan9 Translator |
-| | [`lgcorzo/mobsf-action`](https://github.com/lgcorzo/mobsf-action) | Automated Security Analysis Pipeline Action |
+Rather than duplicating the full multi-repository catalog inside each fork, the canonical, CI-verified repository map and fork governance policy are maintained in one place:
+- **Canonical Repository Map**: <https://lgcorzo.github.io/REPOSITORIES.md>
+- **Fork Governance & Policy**: <https://lgcorzo.github.io/fork-policy.html>
+- **Unified Ecosystem Portal**: <https://lgcorzo.github.io/start-here/>
+<!--/DG:ECOSYSTEM-POINTER-->
 
 ### Automated CI/CD Maintenance Architecture
 
